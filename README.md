@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.15.0` (2026-09-04)
-- **Last commit**: 2026-11-26
+- **Last commit**: 2026-11-29
 - **Assets in release**: 9
 
 ## Popularity
 
-- **Stars**: 1,775 · **Forks**: 143 · **Open issues**: 385 · **Contributors**: 65
+- **Stars**: 1,775 · **Forks**: 144 · **Open issues**: 385 · **Contributors**: 66
 
 ## Totals (cumulative)
 
-- **Releases**: 28 · **Merged PRs**: 1074 · **Open PRs**: 14 · **Closed issues**: 370 · **Open issues**: 15 · **Commits**: 1067
+- **Releases**: 28 · **Merged PRs**: 1075 · **Open PRs**: 14 · **Closed issues**: 371 · **Open issues**: 14 · **Commits**: 1068
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 0 | 48 | 13 | 11 | 13 | 66 |
-| last60d | 2026-09-29 | 0 | 53 | 14 | 16 | 14 | 66 |
-| 90d | 2026-08-30 | 2 | 73 | 14 | 18 | 14 | 77 |
-| last180d | 2026-06-01 | 3 | 116 | 14 | 26 | 15 | 121 |
-| 360d | 2025-12-03 | 8 | 250 | 14 | 57 | 15 | 251 |
-| last720d | 2024-12-08 | 15 | 582 | 14 | 187 | 15 | 575 |
+| 30d | 2026-10-30 | 0 | 49 | 13 | 12 | 12 | 64 |
+| last60d | 2026-09-30 | 0 | 54 | 14 | 17 | 13 | 67 |
+| 90d | 2026-08-31 | 2 | 72 | 14 | 19 | 13 | 72 |
+| last180d | 2026-06-02 | 3 | 115 | 14 | 27 | 14 | 121 |
+| 360d | 2025-12-04 | 8 | 251 | 14 | 58 | 14 | 249 |
+| last720d | 2024-12-09 | 15 | 577 | 14 | 187 | 14 | 576 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for copacetic lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T06:25:15Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T05:44:42Z._
