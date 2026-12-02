@@ -26,11 +26,11 @@ Total: **86,638** lines of code across **397** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **8.3 / 10**
+Overall score: **8.2 / 10**
 
 Lowest-scoring checks:
 
-- **Vulnerabilities** (0/10) — 17 existing vulnerabilities detected
+- **Vulnerabilities** (0/10) — 21 existing vulnerabilities detected
 - **Fuzzing** (0/10) — project is not fuzzed
 
 ## Source
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.15.0` (2026-09-04)
-- **Last commit**: 2026-12-01
+- **Last commit**: 2026-12-02
 - **Assets in release**: 9
 
 ## Popularity
 
-- **Stars**: 1,778 · **Forks**: 144 · **Open issues**: 385 · **Contributors**: 66
+- **Stars**: 1,779 · **Forks**: 143 · **Open issues**: 385 · **Contributors**: 66
 
 ## Totals (cumulative)
 
-- **Releases**: 28 · **Merged PRs**: 1080 · **Open PRs**: 15 · **Closed issues**: 371 · **Open issues**: 14 · **Commits**: 1073
+- **Releases**: 28 · **Merged PRs**: 1084 · **Open PRs**: 17 · **Closed issues**: 371 · **Open issues**: 14 · **Commits**: 1077
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 0 | 54 | 14 | 12 | 12 | 69 |
-| last60d | 2026-10-02 | 0 | 59 | 15 | 17 | 13 | 72 |
-| 90d | 2026-09-02 | 2 | 74 | 15 | 19 | 13 | 77 |
-| last180d | 2026-06-04 | 3 | 119 | 15 | 27 | 14 | 126 |
-| 360d | 2025-12-06 | 8 | 256 | 15 | 58 | 14 | 254 |
-| last720d | 2024-12-11 | 15 | 582 | 15 | 184 | 14 | 575 |
+| 30d | 2026-11-02 | 0 | 58 | 16 | 12 | 12 | 73 |
+| last60d | 2026-10-03 | 0 | 63 | 17 | 17 | 13 | 76 |
+| 90d | 2026-09-03 | 2 | 77 | 17 | 19 | 13 | 81 |
+| last180d | 2026-06-05 | 3 | 123 | 17 | 27 | 14 | 130 |
+| 360d | 2025-12-07 | 8 | 260 | 17 | 58 | 14 | 258 |
+| last720d | 2024-12-12 | 15 | 584 | 17 | 184 | 14 | 579 |
 
 ## Release assets
 
@@ -96,4 +96,4 @@ Install metadata for copacetic lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T14:25:58Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T20:14:09Z._
