@@ -43,6 +43,17 @@
     - tbutter@gmail.com
   licenses:
     - Apache-2.0
+- repo: nix_stable_26_11
+  srcname: copacetic
+  visiblename: copacetic
+  version: 0.14.2
+  origversion: null
+  status: outdated
+  summary: Tool for directly patching vulnerabilities in container images
+  maintainers:
+    - tbutter@gmail.com
+  licenses:
+    - Apache-2.0
 - repo: nix_unstable
   srcname: copacetic
   visiblename: copacetic
