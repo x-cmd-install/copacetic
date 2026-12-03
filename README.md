@@ -14,11 +14,11 @@ x install copacetic
 
 ## Code insight
 
-Total: **86,638** lines of code across **397** files in the top 5 languages.
+Total: **86,928** lines of code across **399** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 81,750 | 10,722 | 8,690 | 328 |
+| Go | 82,040 | 10,744 | 8,722 | 330 |
 | Json | 1,809 | 0 | 0 | 41 |
 | Sh | 1,756 | 145 | 202 | 15 |
 | JavaScript | 473 | 27 | 31 | 12 |
@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,779 · **Forks**: 143 · **Open issues**: 385 · **Contributors**: 66
+- **Stars**: 1,781 · **Forks**: 142 · **Open issues**: 385 · **Contributors**: 66
 
 ## Totals (cumulative)
 
-- **Releases**: 28 · **Merged PRs**: 1084 · **Open PRs**: 17 · **Closed issues**: 371 · **Open issues**: 14 · **Commits**: 1077
+- **Releases**: 28 · **Merged PRs**: 1086 · **Open PRs**: 15 · **Closed issues**: 371 · **Open issues**: 14 · **Commits**: 1079
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 0 | 58 | 16 | 12 | 12 | 73 |
-| last60d | 2026-10-03 | 0 | 63 | 17 | 17 | 13 | 76 |
-| 90d | 2026-09-03 | 2 | 77 | 17 | 19 | 13 | 81 |
-| last180d | 2026-06-05 | 3 | 123 | 17 | 27 | 14 | 130 |
-| 360d | 2025-12-07 | 8 | 260 | 17 | 58 | 14 | 258 |
-| last720d | 2024-12-12 | 15 | 584 | 17 | 184 | 14 | 579 |
+| 30d | 2026-11-03 | 0 | 60 | 14 | 12 | 12 | 75 |
+| last60d | 2026-10-04 | 0 | 65 | 15 | 17 | 13 | 78 |
+| 90d | 2026-09-04 | 1 | 78 | 15 | 19 | 13 | 83 |
+| last180d | 2026-06-06 | 3 | 125 | 15 | 27 | 14 | 132 |
+| 360d | 2025-12-08 | 8 | 260 | 15 | 58 | 14 | 260 |
+| last720d | 2024-12-13 | 15 | 586 | 15 | 184 | 14 | 579 |
 
 ## Release assets
 
@@ -80,7 +80,7 @@ Lowest-scoring checks:
 
 ## Distribution status
 
-Reported by **6** distros on [repology.org](https://repology.org/project/copacetic). **2** are ✅ on the latest upstream release, **4** are ⚠️ on an older version.
+Reported by **7** distros on [repology.org](https://repology.org/project/copacetic). **2** are ✅ on the latest upstream release, **5** are ⚠️ on an older version.
 
 | Distro | Version | Status |
 |--------|---------|--------|
@@ -96,4 +96,4 @@ Install metadata for copacetic lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T20:14:09Z._
+_Snapshot: `data/card/261203.yml` · 2026-12-03T23:53:12Z._
