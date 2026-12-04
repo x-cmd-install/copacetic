@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-03 | 0 | 60 | 14 | 12 | 12 | 75 |
-| last60d | 2026-10-04 | 0 | 65 | 15 | 17 | 13 | 78 |
-| 90d | 2026-09-04 | 1 | 78 | 15 | 19 | 13 | 83 |
-| last180d | 2026-06-06 | 3 | 125 | 15 | 27 | 14 | 132 |
-| 360d | 2025-12-08 | 8 | 260 | 15 | 58 | 14 | 260 |
-| last720d | 2024-12-13 | 15 | 586 | 15 | 184 | 14 | 579 |
+| 30d | 2026-11-04 | 0 | 59 | 14 | 12 | 12 | 75 |
+| last60d | 2026-10-05 | 0 | 65 | 14 | 16 | 12 | 78 |
+| 90d | 2026-09-05 | 0 | 78 | 15 | 19 | 13 | 83 |
+| last180d | 2026-06-07 | 3 | 125 | 15 | 27 | 14 | 132 |
+| 360d | 2025-12-09 | 8 | 260 | 15 | 58 | 14 | 260 |
+| last720d | 2024-12-14 | 15 | 586 | 15 | 184 | 14 | 579 |
 
 ## Release assets
 
@@ -78,15 +78,6 @@ Lowest-scoring checks:
 | [copa_0.15.0_linux_arm64.tar.gz](https://github.com/project-copacetic/copacetic/releases/download/v0.15.0/copa_0.15.0_linux_arm64.tar.gz) | 9.0 MiB | `native/linux/arm64` |
 | [copa_0.15.0_linux_arm64.tar.gz.sbom.json](https://github.com/project-copacetic/copacetic/releases/download/v0.15.0/copa_0.15.0_linux_arm64.tar.gz.sbom.json) | 210.4 KiB | `native/linux/arm64` |
 
-## Distribution status
-
-Reported by **7** distros on [repology.org](https://repology.org/project/copacetic). **2** are ✅ on the latest upstream release, **5** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Nix unstable | `0.14.2` | ⚠️ outdated |
-| openSUSE Tumbleweed | `0.15.0` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for copacetic lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `copacetic` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -96,4 +87,4 @@ Install metadata for copacetic lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261203.yml` · 2026-12-03T23:53:12Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T13:01:59Z._
