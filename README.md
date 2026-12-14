@@ -14,11 +14,11 @@ x install copacetic
 
 ## Code insight
 
-Total: **87,616** lines of code across **402** files in the top 5 languages.
+Total: **90,015** lines of code across **406** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 82,728 | 11,216 | 8,812 | 333 |
+| Go | 85,127 | 10,965 | 8,966 | 337 |
 | Json | 1,809 | 0 | 0 | 41 |
 | Sh | 1,756 | 145 | 202 | 15 |
 | JavaScript | 473 | 27 | 31 | 12 |
@@ -30,8 +30,8 @@ Overall score: **8.3 / 10**
 
 Lowest-scoring checks:
 
-- **Vulnerabilities** (0/10) — 27 existing vulnerabilities detected
 - **Fuzzing** (0/10) — project is not fuzzed
+- **Vulnerabilities** (0/10) — 27 existing vulnerabilities detected
 
 ## Source
 
@@ -41,42 +41,42 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v0.15.0` (2026-09-04)
-- **Last commit**: 2026-12-11
+- **Latest**: `v0.16.0-rc.1` (2026-12-13)
+- **Last commit**: 2026-12-14
 - **Assets in release**: 9
 
 ## Popularity
 
-- **Stars**: 1,787 · **Forks**: 143 · **Open issues**: 387 · **Contributors**: 69
+- **Stars**: 1,787 · **Forks**: 143 · **Open issues**: 387 · **Contributors**: 71
 
 ## Totals (cumulative)
 
-- **Releases**: 28 · **Merged PRs**: 1099 · **Open PRs**: 20 · **Closed issues**: 374 · **Open issues**: 13 · **Commits**: 1092
+- **Releases**: 30 · **Merged PRs**: 1106 · **Open PRs**: 17 · **Closed issues**: 377 · **Open issues**: 10 · **Commits**: 1098
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 0 | 52 | 15 | 6 | 5 | 43 |
-| last60d | 2026-10-14 | 0 | 77 | 19 | 18 | 12 | 91 |
-| 90d | 2026-09-14 | 0 | 81 | 20 | 21 | 12 | 91 |
-| last180d | 2026-06-16 | 3 | 133 | 20 | 30 | 13 | 133 |
-| 360d | 2025-12-18 | 8 | 266 | 20 | 60 | 13 | 265 |
-| last720d | 2024-12-23 | 15 | 592 | 20 | 186 | 13 | 588 |
+| 30d | 2026-11-14 | 2 | 54 | 14 | 6 | 4 | 49 |
+| last60d | 2026-10-15 | 2 | 84 | 16 | 21 | 9 | 97 |
+| 90d | 2026-09-15 | 2 | 88 | 17 | 24 | 9 | 97 |
+| last180d | 2026-06-17 | 5 | 140 | 17 | 33 | 10 | 139 |
+| 360d | 2025-12-19 | 10 | 272 | 17 | 63 | 10 | 271 |
+| last720d | 2024-12-24 | 17 | 599 | 17 | 189 | 10 | 591 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [copacetic_checksums.txt](https://github.com/project-copacetic/copacetic/releases/download/v0.15.0/copacetic_checksums.txt) | 820 B | `other` |
-| [copa_0.15.0_darwin_amd64.tar.gz](https://github.com/project-copacetic/copacetic/releases/download/v0.15.0/copa_0.15.0_darwin_amd64.tar.gz) | 10.2 MiB | `native/darwin/x64` |
-| [copa_0.15.0_darwin_amd64.tar.gz.sbom.json](https://github.com/project-copacetic/copacetic/releases/download/v0.15.0/copa_0.15.0_darwin_amd64.tar.gz.sbom.json) | 210.5 KiB | `native/darwin/x64` |
-| [copa_0.15.0_darwin_arm64.tar.gz](https://github.com/project-copacetic/copacetic/releases/download/v0.15.0/copa_0.15.0_darwin_arm64.tar.gz) | 9.5 MiB | `native/darwin/arm64` |
-| [copa_0.15.0_darwin_arm64.tar.gz.sbom.json](https://github.com/project-copacetic/copacetic/releases/download/v0.15.0/copa_0.15.0_darwin_arm64.tar.gz.sbom.json) | 210.5 KiB | `native/darwin/arm64` |
-| [copa_0.15.0_linux_amd64.tar.gz](https://github.com/project-copacetic/copacetic/releases/download/v0.15.0/copa_0.15.0_linux_amd64.tar.gz) | 9.9 MiB | `native/linux/x64` |
-| [copa_0.15.0_linux_amd64.tar.gz.sbom.json](https://github.com/project-copacetic/copacetic/releases/download/v0.15.0/copa_0.15.0_linux_amd64.tar.gz.sbom.json) | 210.4 KiB | `native/linux/x64` |
-| [copa_0.15.0_linux_arm64.tar.gz](https://github.com/project-copacetic/copacetic/releases/download/v0.15.0/copa_0.15.0_linux_arm64.tar.gz) | 9.0 MiB | `native/linux/arm64` |
-| [copa_0.15.0_linux_arm64.tar.gz.sbom.json](https://github.com/project-copacetic/copacetic/releases/download/v0.15.0/copa_0.15.0_linux_arm64.tar.gz.sbom.json) | 210.4 KiB | `native/linux/arm64` |
+| [copacetic_checksums.txt](https://github.com/project-copacetic/copacetic/releases/download/v0.15.1/copacetic_checksums.txt) | 820 B | `other` |
+| [copa_0.15.1_darwin_amd64.tar.gz](https://github.com/project-copacetic/copacetic/releases/download/v0.15.1/copa_0.15.1_darwin_amd64.tar.gz) | 10.3 MiB | `native/darwin/x64` |
+| [copa_0.15.1_darwin_amd64.tar.gz.sbom.json](https://github.com/project-copacetic/copacetic/releases/download/v0.15.1/copa_0.15.1_darwin_amd64.tar.gz.sbom.json) | 214.8 KiB | `native/darwin/x64` |
+| [copa_0.15.1_darwin_arm64.tar.gz](https://github.com/project-copacetic/copacetic/releases/download/v0.15.1/copa_0.15.1_darwin_arm64.tar.gz) | 9.6 MiB | `native/darwin/arm64` |
+| [copa_0.15.1_darwin_arm64.tar.gz.sbom.json](https://github.com/project-copacetic/copacetic/releases/download/v0.15.1/copa_0.15.1_darwin_arm64.tar.gz.sbom.json) | 214.8 KiB | `native/darwin/arm64` |
+| [copa_0.15.1_linux_amd64.tar.gz](https://github.com/project-copacetic/copacetic/releases/download/v0.15.1/copa_0.15.1_linux_amd64.tar.gz) | 10.0 MiB | `native/linux/x64` |
+| [copa_0.15.1_linux_amd64.tar.gz.sbom.json](https://github.com/project-copacetic/copacetic/releases/download/v0.15.1/copa_0.15.1_linux_amd64.tar.gz.sbom.json) | 214.7 KiB | `native/linux/x64` |
+| [copa_0.15.1_linux_arm64.tar.gz](https://github.com/project-copacetic/copacetic/releases/download/v0.15.1/copa_0.15.1_linux_arm64.tar.gz) | 9.1 MiB | `native/linux/arm64` |
+| [copa_0.15.1_linux_arm64.tar.gz.sbom.json](https://github.com/project-copacetic/copacetic/releases/download/v0.15.1/copa_0.15.1_linux_arm64.tar.gz.sbom.json) | 214.7 KiB | `native/linux/arm64` |
 
 ## Improve this data
 
@@ -87,4 +87,4 @@ Install metadata for copacetic lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T11:47:34Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T12:34:56Z._
