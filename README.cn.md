@@ -14,11 +14,11 @@ x install copacetic
 
 ## 代码洞察
 
-合计: **90,015** 行代码（覆盖前 5 种语言、共 **406** 个文件）。
+合计: **90,089** 行代码（覆盖前 5 种语言、共 **406** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 85,127 | 10,965 | 8,966 | 337 |
+| Go | 85,201 | 10,973 | 8,977 | 337 |
 | Json | 1,809 | 0 | 0 | 41 |
 | Sh | 1,756 | 145 | 202 | 15 |
 | JavaScript | 473 | 27 | 31 | 12 |
@@ -30,8 +30,8 @@ x install copacetic
 
 评分最低的几项:
 
-- **Fuzzing** (0/10) — project is not fuzzed
 - **Vulnerabilities** (0/10) — 27 existing vulnerabilities detected
+- **Fuzzing** (0/10) — project is not fuzzed
 
 ## 源代码
 
@@ -42,27 +42,27 @@ x install copacetic
 ## 发布
 
 - **最新版本**: `v0.16.0-rc.1` (2026-12-13)
-- **最近提交**: 2026-12-14
+- **最近提交**: 2026-12-15
 - **Release 含资产**: 9 个
 
 ## 流行度
 
-- **Star**: 1,787 · **Fork**: 143 · **开放 issue**: 387 · **贡献者**: 71
+- **Star**: 1,787 · **Fork**: 144 · **开放 issue**: 393 · **贡献者**: 72
 
 ## 累计统计
 
-- **发布数**: 30 · **已合并 PR**: 1106 · **开放 PR**: 17 · **已关闭 issue**: 377 · **开放 issue**: 10 · **提交数**: 1098
+- **发布数**: 30 · **已合并 PR**: 1108 · **开放 PR**: 19 · **已关闭 issue**: 379 · **开放 issue**: 14 · **提交数**: 1100
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 2 | 54 | 14 | 6 | 4 | 49 |
-| last60d | 2026-10-15 | 2 | 84 | 16 | 21 | 9 | 97 |
-| 90d | 2026-09-15 | 2 | 88 | 17 | 24 | 9 | 97 |
-| last180d | 2026-06-17 | 5 | 140 | 17 | 33 | 10 | 139 |
-| 360d | 2025-12-19 | 10 | 272 | 17 | 63 | 10 | 271 |
-| last720d | 2024-12-24 | 17 | 599 | 17 | 189 | 10 | 591 |
+| 30d | 2026-11-15 | 2 | 54 | 16 | 8 | 8 | 51 |
+| last60d | 2026-10-16 | 2 | 86 | 18 | 23 | 13 | 99 |
+| 90d | 2026-09-16 | 2 | 90 | 19 | 26 | 13 | 99 |
+| last180d | 2026-06-18 | 5 | 142 | 19 | 35 | 14 | 141 |
+| 360d | 2025-12-20 | 10 | 274 | 19 | 65 | 14 | 273 |
+| last720d | 2024-12-25 | 17 | 601 | 19 | 191 | 14 | 593 |
 
 ## Release 资产
 
@@ -78,6 +78,15 @@ x install copacetic
 | [copa_0.15.1_linux_arm64.tar.gz](https://github.com/project-copacetic/copacetic/releases/download/v0.15.1/copa_0.15.1_linux_arm64.tar.gz) | 9.1 MiB | `native/linux/arm64` |
 | [copa_0.15.1_linux_arm64.tar.gz.sbom.json](https://github.com/project-copacetic/copacetic/releases/download/v0.15.1/copa_0.15.1_linux_arm64.tar.gz.sbom.json) | 214.7 KiB | `native/linux/arm64` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/copacetic) 上共有 **7** 个发行版报告此项目。**1** 个 ✅ 已是最新上游版本，**6** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Nix unstable | `0.14.2` | ⚠️ outdated |
+| openSUSE Tumbleweed | `0.15.0` | ⚠️ outdated |
+
 ## 改进这些数据
 
 copacetic 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `copacetic` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -87,4 +96,4 @@ copacetic 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261214.yml` · 2026-12-14T12:34:57Z._
+_数据快照: `data/card/261215.yml` · 2026-12-15T18:27:29Z._
