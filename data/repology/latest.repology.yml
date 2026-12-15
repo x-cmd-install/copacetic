@@ -2,8 +2,8 @@
   srcname: copacetic-bin
   binname: copacetic-bin
   visiblename: copacetic-bin
-  version: 0.15.0
-  origversion: 0.15.0-1
+  version: 0.15.1
+  origversion: 0.15.1-1
   status: newest
   summary: CLI tool for directly patching container images
   maintainers:
@@ -78,7 +78,7 @@
   visiblename: copacetic
   version: 0.15.0
   origversion: 0.15.0-1.1
-  status: newest
+  status: outdated
   summary: CLI tool for directly patching container images using reports from vulnerability scanners
   licenses:
     - Apache-2.0
