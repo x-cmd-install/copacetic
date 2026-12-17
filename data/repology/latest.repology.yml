@@ -76,9 +76,9 @@
     - copacetic-fish-completion
     - copacetic-zsh-completion
   visiblename: copacetic
-  version: 0.15.0
-  origversion: 0.15.0-1.1
-  status: outdated
+  version: 0.15.1
+  origversion: 0.15.1-1.1
+  status: newest
   summary: CLI tool for directly patching container images using reports from vulnerability scanners
   licenses:
     - Apache-2.0

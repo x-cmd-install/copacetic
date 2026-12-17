@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 820,
       "digest": "sha256:3612434aa05847ebaf67af82435db76ae76265e8590445f614198b802ea2c4df",
-      "download_count": 198,
+      "download_count": 260,
       "created_at": "2026-12-13T23:32:03Z",
       "updated_at": "2026-12-13T23:32:04Z",
       "browser_download_url": "https://github.com/project-copacetic/copacetic/releases/download/v0.15.1/copacetic_checksums.txt"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 10031472,
       "digest": "sha256:6d64e83ec9cee3900a95c59a690000d30145ad1711ab27ff5f061b8744e050a2",
-      "download_count": 14,
+      "download_count": 21,
       "created_at": "2026-12-13T23:32:01Z",
       "updated_at": "2026-12-13T23:32:02Z",
       "browser_download_url": "https://github.com/project-copacetic/copacetic/releases/download/v0.15.1/copa_0.15.1_darwin_arm64.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 10531344,
       "digest": "sha256:569efe826e1ad80fe1fb4c284cfc41cb2834f3d7dce2518263365428f30770dd",
-      "download_count": 860,
+      "download_count": 1010,
       "created_at": "2026-12-13T23:32:01Z",
       "updated_at": "2026-12-13T23:32:02Z",
       "browser_download_url": "https://github.com/project-copacetic/copacetic/releases/download/v0.15.1/copa_0.15.1_linux_amd64.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 9531011,
       "digest": "sha256:a4c0211a59f0722409baaf1950699936ea4c4ce5dc4ef0926446085215760be9",
-      "download_count": 37,
+      "download_count": 38,
       "created_at": "2026-12-13T23:32:01Z",
       "updated_at": "2026-12-13T23:32:02Z",
       "browser_download_url": "https://github.com/project-copacetic/copacetic/releases/download/v0.15.1/copa_0.15.1_linux_arm64.tar.gz"
