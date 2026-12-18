@@ -14,19 +14,19 @@ x install copacetic
 
 ## Code insight
 
-Total: **90,133** lines of code across **407** files in the top 5 languages.
+Total: **93,494** lines of code across **420** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 85,245 | 10,976 | 8,983 | 338 |
-| Json | 1,809 | 0 | 0 | 41 |
-| Sh | 1,756 | 145 | 202 | 15 |
+| Go | 88,371 | 11,986 | 9,233 | 348 |
+| Sh | 1,931 | 196 | 228 | 17 |
+| Json | 1,869 | 0 | 0 | 42 |
 | JavaScript | 473 | 27 | 31 | 12 |
 | Css | 350 | 13 | 22 | 1 |
 
 ## OpenSSF Scorecard
 
-Overall score: **8.3 / 10**
+Overall score: **8.2 / 10**
 
 Lowest-scoring checks:
 
@@ -41,8 +41,8 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v0.16.0-rc.1` (2026-12-13)
-- **Last commit**: 2026-12-16
+- **Latest**: `v0.16.0` (2026-12-17)
+- **Last commit**: 2026-12-17
 - **Assets in release**: 9
 
 ## Popularity
@@ -51,41 +51,32 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 30 · **Merged PRs**: 1110 · **Open PRs**: 19 · **Closed issues**: 379 · **Open issues**: 14 · **Commits**: 1102
+- **Releases**: 31 · **Merged PRs**: 1115 · **Open PRs**: 18 · **Closed issues**: 381 · **Open issues**: 12 · **Commits**: 1107
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 2 | 49 | 16 | 8 | 8 | 53 |
-| last60d | 2026-10-18 | 2 | 86 | 18 | 23 | 13 | 101 |
-| 90d | 2026-09-18 | 2 | 90 | 19 | 26 | 13 | 101 |
-| last180d | 2026-06-20 | 5 | 144 | 19 | 35 | 14 | 143 |
-| 360d | 2025-12-22 | 10 | 275 | 19 | 65 | 14 | 275 |
-| last720d | 2024-12-27 | 17 | 603 | 19 | 191 | 14 | 595 |
+| 30d | 2026-11-18 | 3 | 52 | 15 | 10 | 6 | 58 |
+| last60d | 2026-10-19 | 3 | 91 | 17 | 25 | 11 | 106 |
+| 90d | 2026-09-19 | 3 | 95 | 18 | 28 | 11 | 106 |
+| last180d | 2026-06-21 | 6 | 149 | 18 | 37 | 12 | 148 |
+| 360d | 2025-12-23 | 11 | 280 | 18 | 67 | 12 | 280 |
+| last720d | 2024-12-28 | 18 | 608 | 18 | 193 | 12 | 600 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [copacetic_checksums.txt](https://github.com/project-copacetic/copacetic/releases/download/v0.15.1/copacetic_checksums.txt) | 820 B | `other` |
-| [copa_0.15.1_darwin_amd64.tar.gz](https://github.com/project-copacetic/copacetic/releases/download/v0.15.1/copa_0.15.1_darwin_amd64.tar.gz) | 10.3 MiB | `native/darwin/x64` |
-| [copa_0.15.1_darwin_amd64.tar.gz.sbom.json](https://github.com/project-copacetic/copacetic/releases/download/v0.15.1/copa_0.15.1_darwin_amd64.tar.gz.sbom.json) | 214.8 KiB | `native/darwin/x64` |
-| [copa_0.15.1_darwin_arm64.tar.gz](https://github.com/project-copacetic/copacetic/releases/download/v0.15.1/copa_0.15.1_darwin_arm64.tar.gz) | 9.6 MiB | `native/darwin/arm64` |
-| [copa_0.15.1_darwin_arm64.tar.gz.sbom.json](https://github.com/project-copacetic/copacetic/releases/download/v0.15.1/copa_0.15.1_darwin_arm64.tar.gz.sbom.json) | 214.8 KiB | `native/darwin/arm64` |
-| [copa_0.15.1_linux_amd64.tar.gz](https://github.com/project-copacetic/copacetic/releases/download/v0.15.1/copa_0.15.1_linux_amd64.tar.gz) | 10.0 MiB | `native/linux/x64` |
-| [copa_0.15.1_linux_amd64.tar.gz.sbom.json](https://github.com/project-copacetic/copacetic/releases/download/v0.15.1/copa_0.15.1_linux_amd64.tar.gz.sbom.json) | 214.7 KiB | `native/linux/x64` |
-| [copa_0.15.1_linux_arm64.tar.gz](https://github.com/project-copacetic/copacetic/releases/download/v0.15.1/copa_0.15.1_linux_arm64.tar.gz) | 9.1 MiB | `native/linux/arm64` |
-| [copa_0.15.1_linux_arm64.tar.gz.sbom.json](https://github.com/project-copacetic/copacetic/releases/download/v0.15.1/copa_0.15.1_linux_arm64.tar.gz.sbom.json) | 214.7 KiB | `native/linux/arm64` |
-
-## Distribution status
-
-Reported by **7** distros on [repology.org](https://repology.org/project/copacetic). **2** are ✅ on the latest upstream release, **5** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Nix unstable | `0.14.2` | ⚠️ outdated |
-| openSUSE Tumbleweed | `0.15.1` | ✅ latest |
+| [copacetic_checksums.txt](https://github.com/project-copacetic/copacetic/releases/download/v0.16.0/copacetic_checksums.txt) | 820 B | `other` |
+| [copa_0.16.0_darwin_amd64.tar.gz](https://github.com/project-copacetic/copacetic/releases/download/v0.16.0/copa_0.16.0_darwin_amd64.tar.gz) | 11.0 MiB | `native/darwin/x64` |
+| [copa_0.16.0_darwin_amd64.tar.gz.sbom.json](https://github.com/project-copacetic/copacetic/releases/download/v0.16.0/copa_0.16.0_darwin_amd64.tar.gz.sbom.json) | 222.4 KiB | `native/darwin/x64` |
+| [copa_0.16.0_darwin_arm64.tar.gz](https://github.com/project-copacetic/copacetic/releases/download/v0.16.0/copa_0.16.0_darwin_arm64.tar.gz) | 10.1 MiB | `native/darwin/arm64` |
+| [copa_0.16.0_darwin_arm64.tar.gz.sbom.json](https://github.com/project-copacetic/copacetic/releases/download/v0.16.0/copa_0.16.0_darwin_arm64.tar.gz.sbom.json) | 222.4 KiB | `native/darwin/arm64` |
+| [copa_0.16.0_linux_amd64.tar.gz](https://github.com/project-copacetic/copacetic/releases/download/v0.16.0/copa_0.16.0_linux_amd64.tar.gz) | 10.7 MiB | `native/linux/x64` |
+| [copa_0.16.0_linux_amd64.tar.gz.sbom.json](https://github.com/project-copacetic/copacetic/releases/download/v0.16.0/copa_0.16.0_linux_amd64.tar.gz.sbom.json) | 222.2 KiB | `native/linux/x64` |
+| [copa_0.16.0_linux_arm64.tar.gz](https://github.com/project-copacetic/copacetic/releases/download/v0.16.0/copa_0.16.0_linux_arm64.tar.gz) | 9.6 MiB | `native/linux/arm64` |
+| [copa_0.16.0_linux_arm64.tar.gz.sbom.json](https://github.com/project-copacetic/copacetic/releases/download/v0.16.0/copa_0.16.0_linux_arm64.tar.gz.sbom.json) | 222.2 KiB | `native/linux/arm64` |
 
 ## Improve this data
 
@@ -96,4 +87,4 @@ Install metadata for copacetic lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T04:44:22Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T04:00:27Z._
