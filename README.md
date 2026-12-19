@@ -30,8 +30,8 @@ Overall score: **8.2 / 10**
 
 Lowest-scoring checks:
 
-- **Vulnerabilities** (0/10) — 27 existing vulnerabilities detected
 - **Fuzzing** (0/10) — project is not fuzzed
+- **Vulnerabilities** (0/10) — 27 existing vulnerabilities detected
 
 ## Source
 
@@ -51,18 +51,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 31 · **Merged PRs**: 1115 · **Open PRs**: 18 · **Closed issues**: 381 · **Open issues**: 12 · **Commits**: 1107
+- **Releases**: 31 · **Merged PRs**: 1115 · **Open PRs**: 19 · **Closed issues**: 381 · **Open issues**: 12 · **Commits**: 1107
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 3 | 52 | 15 | 10 | 6 | 58 |
-| last60d | 2026-10-19 | 3 | 91 | 17 | 25 | 11 | 106 |
-| 90d | 2026-09-19 | 3 | 95 | 18 | 28 | 11 | 106 |
-| last180d | 2026-06-21 | 6 | 149 | 18 | 37 | 12 | 148 |
-| 360d | 2025-12-23 | 11 | 280 | 18 | 67 | 12 | 280 |
-| last720d | 2024-12-28 | 18 | 608 | 18 | 193 | 12 | 600 |
+| 30d | 2026-11-19 | 3 | 48 | 16 | 10 | 6 | 58 |
+| last60d | 2026-10-20 | 3 | 91 | 18 | 23 | 11 | 106 |
+| 90d | 2026-09-20 | 3 | 95 | 19 | 28 | 11 | 106 |
+| last180d | 2026-06-22 | 6 | 145 | 19 | 37 | 12 | 148 |
+| 360d | 2025-12-24 | 11 | 280 | 19 | 67 | 12 | 280 |
+| last720d | 2024-12-29 | 18 | 608 | 19 | 193 | 12 | 600 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for copacetic lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T04:00:27Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T03:57:00Z._
