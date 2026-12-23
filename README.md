@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 3 | 47 | 17 | 10 | 5 | 43 |
-| last60d | 2026-10-23 | 3 | 93 | 20 | 21 | 12 | 109 |
-| 90d | 2026-09-23 | 3 | 99 | 21 | 28 | 12 | 109 |
-| last180d | 2026-06-25 | 6 | 148 | 21 | 37 | 13 | 148 |
-| 360d | 2025-12-27 | 11 | 284 | 21 | 67 | 13 | 278 |
-| last720d | 2025-01-01 | 18 | 611 | 21 | 192 | 13 | 603 |
+| 30d | 2026-11-23 | 3 | 41 | 17 | 8 | 5 | 43 |
+| last60d | 2026-10-24 | 3 | 93 | 20 | 21 | 12 | 109 |
+| 90d | 2026-09-24 | 3 | 98 | 21 | 28 | 12 | 109 |
+| last180d | 2026-06-26 | 6 | 148 | 21 | 37 | 13 | 148 |
+| 360d | 2025-12-28 | 11 | 284 | 21 | 66 | 13 | 278 |
+| last720d | 2025-01-02 | 18 | 611 | 21 | 192 | 13 | 603 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for copacetic lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T05:39:41Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T04:52:39Z._
