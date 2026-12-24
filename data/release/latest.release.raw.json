@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 820,
       "digest": "sha256:07d344e04b9443af97e566afe7192504e10cfbe265f89851550287009ca06aae",
-      "download_count": 509,
+      "download_count": 611,
       "created_at": "2026-12-17T09:44:04Z",
       "updated_at": "2026-12-17T09:44:04Z",
       "browser_download_url": "https://github.com/project-copacetic/copacetic/releases/download/v0.16.0/copacetic_checksums.txt"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 10604534,
       "digest": "sha256:97e57060ca2be46b1f6a76e5ff62be5f49b71ae0195fc4a36c329715794158c0",
-      "download_count": 15,
+      "download_count": 17,
       "created_at": "2026-12-17T09:44:01Z",
       "updated_at": "2026-12-17T09:44:02Z",
       "browser_download_url": "https://github.com/project-copacetic/copacetic/releases/download/v0.16.0/copa_0.16.0_darwin_arm64.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 227693,
       "digest": "sha256:b7a64c31fe594072f373f0a1302e5afec4a602f1f2bf63827f44baec3add48bc",
-      "download_count": 5,
+      "download_count": 6,
       "created_at": "2026-12-17T09:44:03Z",
       "updated_at": "2026-12-17T09:44:03Z",
       "browser_download_url": "https://github.com/project-copacetic/copacetic/releases/download/v0.16.0/copa_0.16.0_darwin_arm64.tar.gz.sbom.json"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 11183958,
       "digest": "sha256:49fcebeaf5456b7aaaf9f9d2d03d89601e87138107d6567dd1e7b19ad81fa196",
-      "download_count": 1364,
+      "download_count": 1601,
       "created_at": "2026-12-17T09:44:01Z",
       "updated_at": "2026-12-17T09:44:02Z",
       "browser_download_url": "https://github.com/project-copacetic/copacetic/releases/download/v0.16.0/copa_0.16.0_linux_amd64.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 10083655,
       "digest": "sha256:e19d15468226f26c651b34c66a51a941c6edf691261d7022ff55b23677c2cdf6",
-      "download_count": 57,
+      "download_count": 80,
       "created_at": "2026-12-17T09:44:01Z",
       "updated_at": "2026-12-17T09:44:02Z",
       "browser_download_url": "https://github.com/project-copacetic/copacetic/releases/download/v0.16.0/copa_0.16.0_linux_arm64.tar.gz"
