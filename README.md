@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,789 · **Forks**: 144 · **Open issues**: 394 · **Contributors**: 72
+- **Stars**: 1,790 · **Forks**: 144 · **Open issues**: 394 · **Contributors**: 72
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 3 | 38 | 18 | 5 | 5 | 43 |
-| last60d | 2026-10-25 | 3 | 93 | 21 | 21 | 12 | 109 |
-| 90d | 2026-09-25 | 3 | 98 | 22 | 27 | 12 | 109 |
-| last180d | 2026-06-27 | 6 | 148 | 22 | 37 | 13 | 148 |
-| 360d | 2025-12-29 | 11 | 281 | 22 | 65 | 13 | 278 |
-| last720d | 2025-01-03 | 18 | 611 | 22 | 192 | 13 | 602 |
+| 30d | 2026-11-25 | 3 | 36 | 18 | 4 | 5 | 43 |
+| last60d | 2026-10-26 | 3 | 93 | 21 | 21 | 12 | 109 |
+| 90d | 2026-09-26 | 3 | 98 | 22 | 27 | 12 | 109 |
+| last180d | 2026-06-28 | 6 | 148 | 22 | 37 | 13 | 148 |
+| 360d | 2025-12-30 | 11 | 281 | 22 | 65 | 13 | 278 |
+| last720d | 2025-01-04 | 18 | 611 | 22 | 192 | 13 | 602 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for copacetic lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T04:57:30Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T04:44:17Z._
