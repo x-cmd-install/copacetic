@@ -2,8 +2,8 @@
   srcname: copacetic-bin
   binname: copacetic-bin
   visiblename: copacetic-bin
-  version: 0.15.1
-  origversion: 0.15.1-1
+  version: 0.16.0
+  origversion: 0.16.0-1
   status: newest
   summary: CLI tool for directly patching container images
   maintainers:
@@ -57,7 +57,7 @@
 - repo: nix_unstable
   srcname: copacetic
   visiblename: copacetic
-  version: 0.14.2
+  version: 0.15.0
   origversion: null
   status: outdated
   summary: Tool for directly patching vulnerabilities in container images
@@ -76,11 +76,23 @@
     - copacetic-fish-completion
     - copacetic-zsh-completion
   visiblename: copacetic
-  version: 0.15.1
-  origversion: 0.15.1-1.1
+  version: 0.16.0
+  origversion: 0.16.0-1.1
   status: newest
   summary: CLI tool for directly patching container images using reports from vulnerability scanners
   licenses:
     - Apache-2.0
   categories:
     - Unspecified
+- repo: vaur
+  srcname: copacetic-bin
+  binname: copacetic-bin
+  visiblename: copacetic-bin
+  version: 0.16.0
+  origversion: 0.16.0-1
+  status: newest
+  summary: CLI tool for directly patching container images
+  maintainers:
+    - bbj@aur
+  licenses:
+    - Apache-2.0
